@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="cabecalho__logo">
+            <span class="cabecalho__logo-simbolo">◉</span>
+            <div class="cabecalho__logo-texto">
+                <strong>Agência</strong>
+                <strong>Criativa Web</strong>
+            </div>
+        </div>
+
+        <button class="cabecalho__menu-botao" id="menu-botao" aria-label="Abrir menu">
+            ☰
+        </button>
+
+        <nav class="cabecalho__menu" id="menu">
+            <ul class="cabecalho__lista">
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#home">Home</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#sobre">Sobre Nós</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#servicos">Serviços</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#depoimentos">Depoimentos</a></li>
+                <li class="cabecalho__item"><a class="cabecalho__link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contato" class="cabecalho__botao-contato botao botao--principal">Fale Conosco</a>
+    </header>
+
+    <main>
+        <section id="home" class="home">
+            <div class="home__texto">
+                <p class="home__subtitulo">Agência Criativa Web</p>
+
+                <h1 class="home__titulo">Transformamos ideias em experiências digitais incríveis</h1>
+
+                <p class="home__descricao">
+                    Criamos soluções criativas e estratégicas para impulsionar marcas
+                    no mundo digital com design, tecnologia e comunicação eficiente.
+                </p>
+
+                <div class="home__botoes">
+                    <a href="#servicos" class="botao botao--principal">Nossos Serviços</a>
+                    <a href="#sobre" class="botao botao--secundario">Ver Portfólio</a>
+                </div>
+            </div>
+
+            <div class="home__imagem">
+                <img src="imagens/banner.jpg" alt="Profissional trabalhando em projeto digital">
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="titulo-secao">
+                <p class="titulo-secao__subtitulo">Sobre Nós</p>
+                <h2 class="titulo-secao__titulo">Uma agência digital que une criatividade, estratégia e tecnologia.</h2>
+            </div>
+
+            <div class="sobre__conteudo">
+                <p>A Agência Criativa Web é uma agência fictícia de design digital especializada em criar experiências online modernas, responsivas e alinhadas com os objetivos de cada marca.</p>
+
+                <p>Nosso trabalho combina estética, funcionalidade e estratégia para desenvolver projetos que conectam empresas ao seu público de forma clara, profissional e memorável.</p>
+
+                <div class="sobre__valores">
+                    <div class="sobre__valor">
+                        <h3>Criatividade</h3>
+                        <p>Soluções visuais marcantes e personalizadas.</p>
+                    </div>
+
+                    <div class="sobre__valor">
+                        <h3>Inovação</h3>
+                        <p>Uso de tecnologia para criar experiências digitais eficientes.</p>
+                    </div>
+
+                    <div class="sobre__valor">
+                        <h3>Resultados</h3>
+                        <p>Projetos pensados para fortalecer marcas e gerar oportunidades.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="servicos">
+            <div class="titulo-secao">
+                <p class="titulo-secao__subtitulo">Serviços</p>
+                <h2 class="titulo-secao__titulo">Soluções completas para sua presença digital.</h2>
+            </div>
+
+            <div class="servicos__grade">
+                <article class="servicos__card">
+                    <span class="servicos__icone">✦</span>
+                    <h3>Design Gráfico</h3>
+                    <p>Criação de peças visuais profissionais para fortalecer a comunicação da marca em diferentes canais.</p>
+                </article>
+
+                <article class="servicos__card">
+                    <span class="servicos__icone">⌘</span>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites modernos, responsivos e funcionais, desenvolvidos para oferecer uma boa experiência ao usuário.</p>
+                </article>
+
+                <article class="servicos__card">
+                    <span class="servicos__icone">◈</span>
+                    <h3>Branding</h3>
+                    <p>Construção de identidade, posicionamento e personalidade visual para marcas que desejam se destacar.</p>
+                </article>
+
+                <article class="servicos__card">
+                    <span class="servicos__icone">◌</span>
+                    <h3>Marketing Digital</h3>
+                    <p>Estratégias para aumentar a visibilidade online e aproximar marcas dos seus clientes.</p>
+                </article>
+
+                <article class="servicos__card">
+                    <span class="servicos__icone">◆</span>
+                    <h3>E-commerce</h3>
+                    <p>Desenvolvimento de lojas virtuais atrativas, organizadas e preparadas para vendas online.</p>
+                </article>
+
+                <article class="servicos__card">
+                    <span class="servicos__icone">◇</span>
+                    <h3>Landing Pages</h3>
+                    <p>Páginas focadas em campanhas, lançamentos, captação de leads e conversão de clientes.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="depoimentos">
+            <div class="titulo-secao">
+                <p class="titulo-secao__subtitulo">Depoimentos</p>
+                <h2 class="titulo-secao__titulo">Clientes que confiaram em nossa criatividade.</h2>
+            </div>
+
+            <div class="depoimentos__grade">
+                <article class="depoimentos__card">
+                    <p>“A Agência Criativa Web renovou completamente a presença digital da nossa marca. O site ficou moderno, leve e muito profissional.”</p>
+                    <h3>Mariana Costa</h3>
+                    <span>Fundadora da Bella Forma Studio</span>
+                </article>
+
+                <article class="depoimentos__card">
+                    <p>“O projeto foi entregue com muita qualidade e atenção aos detalhes. A equipe entendeu exatamente o que a nossa empresa precisava.”</p>
+                    <h3>Rafael Almeida</h3>
+                    <span>Diretor da Nova Era Soluções</span>
+                </article>
+
+                <article class="depoimentos__card">
+                    <p>“Além de um visual incrível, recebemos uma solução funcional e responsiva. Nosso contato com os clientes melhorou muito.”</p>
+                    <h3>Camila Torres</h3>
+                    <span>Gerente da Essenza Digital</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="titulo-secao">
+                <p class="titulo-secao__subtitulo">Contato</p>
+                <h2 class="titulo-secao__titulo">Vamos conversar sobre o seu próximo projeto?</h2>
+            </div>
+
+            <div class="contato__conteudo">
+                <div class="contato__informacoes">
+                    <h3>Informações para contato</h3>
+                    <p><strong>Endereço:</strong> Rio de Janeiro - RJ, Brasil</p>
+                    <p><strong>Telefone:</strong> (21) 3456-7890</p>
+                    <p><strong>E-mail:</strong> contato@agenciacriativaweb.com.br</p>
+                    <p><strong>Atendimento:</strong> Segunda a sexta, das 9h às 18h</p>
+                </div>
+
+                <form class="contato__formulario">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Conte sobre o seu projeto"></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
